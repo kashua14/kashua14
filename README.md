@@ -24,6 +24,8 @@ class Bio extends SoftwareEngineer {
 ```
 
 ## My GitHub Stats:
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=kashua14&theme=0)](https://git-wrapped.com/profiles/kashua14)
+
 
 [![committers.top badge](https://user-badge.committers.top/uganda_private/kashua14.svg)](https://user-badge.committers.top/uganda_private/kashua14)
 <p>
